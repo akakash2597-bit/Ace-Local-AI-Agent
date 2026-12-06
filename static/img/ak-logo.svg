@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="AK Ace Emblem">
+  <defs>
+    <linearGradient id="akBgGrad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1d4ed8" />
+      <stop offset="55%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <radialGradient id="akAura" cx="32" cy="24" r="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.34" />
+      <stop offset="45%" stop-color="#60a5fa" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="akGoldGrad" x1="16" y1="42" x2="48" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fde68a" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+    <linearGradient id="akBorderGrad" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#93c5fd" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0.45" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Emblem Base -->
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#akBgGrad)" />
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#akAura)" />
+  <rect x="3.75" y="3.75" width="56.5" height="56.5" rx="15.25" fill="none" stroke="url(#akBorderGrad)" stroke-width="1.5" />
+
+  <!-- Minimalist Blazer / Collar Lapel Motif at Base -->
+  <path
+    d="M12 57 L24.5 43.5 L32 51.5 L39.5 43.5 L52 57"
+    fill="none"
+    stroke="url(#akGoldGrad)"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M27.5 46.8 L32 54.5 L36.5 46.8"
+    fill="none"
+    stroke="#ffffff"
+    stroke-opacity="0.88"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Warm Gold Accent Spark -->
+  <path
+    d="M49.5 11.5 L50.7 14.3 L53.5 15.5 L50.7 16.7 L49.5 19.5 L48.3 16.7 L45.5 15.5 L48.3 14.3 Z"
+    fill="url(#akGoldGrad)"
+  />
+
+  <!-- Geometric Bold "A" -->
+  <path
+    d="M14.5 39 L22.2 17.5 C22.5 16.6 23.3 16 24.3 16 C25.3 16 26.1 16.6 26.4 17.5 L34.1 39 M17.9 31.6 H30.7"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="4.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Geometric Bold "K" -->
+  <path
+    d="M37.5 16.5 V39 M49.5 16.5 L38.3 28.2 L50.2 39"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="4.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

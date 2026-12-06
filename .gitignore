@@ -2,6 +2,9 @@
 __pycache__/
 *.py[cod]
 *$py.class
+.pytest_cache/
+logs/
+projects/
 
 # Virtual environments & secrets
 venv/
@@ -16,9 +19,11 @@ agent_data.db
 *.db-wal
 *.db-shm
 
-# Personal documents & uploaded images (keep folder structure)
+# Personal documents & temporary per-message uploads
 documents/*
 !documents/.gitkeep
+uploads_temp/
+static/generated/
 
 # OS & editor files
 .DS_Store

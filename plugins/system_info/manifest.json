@@ -1,0 +1,6 @@
+{
+  "name": "system_info",
+  "version": "1.0.0",
+  "description": "Reports Windows OS, Python runtime, CPU cores, and RAM diagnostics.",
+  "author": "Ace AI OS"
+}

@@ -1,0 +1,33 @@
+{
+  "tool_levels": {
+    "calculator": "safe",
+    "get_weather": "safe",
+    "search_documents": "safe",
+    "internet_search": "safe",
+    "analyze_image": "safe",
+    "remember_fact": "safe",
+    "generate_image": "safe",
+    "generate_video": "safe",
+    "open_file": "ask_confirmation",
+    "run_python": "safe",
+    "query_database": "safe",
+    "delete_document": "ask_confirmation",
+    "delete_session": "safe"
+  },
+  "dangerous_patterns": [
+    "os\\.remove\\(",
+    "shutil\\.rmtree\\(",
+    "subprocess\\..*(?:rm|del|rmdir|format|diskpart|shutdown)",
+    "\\bgit\\s+push\\b",
+    "\\bdrop\\s+table\\b",
+    "\\btruncate\\s+table\\b"
+  ],
+  "blocked_patterns": [
+    "\\bshutdown\\s+/[sr]\\b",
+    "\\bshutdown\\s+-h\\b",
+    "\\brm\\s+-rf\\s+/",
+    "\\bformat\\s+[a-z]:",
+    "\\bmkfs\\.",
+    "\\bdel\\s+/[fsq]+\\s+[a-z]:\\\\windows"
+  ]
+}

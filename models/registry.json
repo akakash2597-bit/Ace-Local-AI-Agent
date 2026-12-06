@@ -1,0 +1,32 @@
+{
+  "fast_chat": [
+    "qwen2.5:1.5b",
+    "qwen2.5:3b",
+    "ace:latest"
+  ],
+  "coding": [
+    "deepseek-coder:6.7b",
+    "deepseek-coder:1.3b",
+    "qwen2.5-coder:7b",
+    "qwen2.5-coder:3b",
+    "qwen2.5:3b",
+    "ace:latest"
+  ],
+  "reasoning": [
+    "qwen2.5:14b",
+    "qwen2.5:7b",
+    "ace:latest",
+    "qwen2.5:3b"
+  ],
+  "vision": [
+    "moondream:latest",
+    "moondream",
+    "llava:latest",
+    "llava"
+  ],
+  "summarization": [
+    "qwen2.5:1.5b",
+    "qwen2.5:3b",
+    "ace:latest"
+  ]
+}

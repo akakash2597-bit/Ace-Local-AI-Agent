@@ -1,0 +1,4 @@
+{
+  "level": "safe",
+  "scopes": ["read:system_metrics"]
+}
